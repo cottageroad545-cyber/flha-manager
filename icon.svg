@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="24" fill="#0f172a"/>
+  <rect x="24" y="24" width="144" height="144" rx="16" fill="#fff"/>
+  <rect x="24" y="90" width="144" height="12" fill="#1e40af"/>
+  <rect x="24" y="108" width="72" height="10" fill="#c10532"/>
+  <text x="96" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#1e3a8a">FLHA</text>
+</svg>
